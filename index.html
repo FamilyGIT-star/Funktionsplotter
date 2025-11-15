@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Funktionsplotter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Funktionsplotter</h1>
+    <div class="container">
+        <div class="input-container">
+            <label for="function-input">Funktion f(x):</label>
+            <input type="text" id="function-input" placeholder="z.B. x*x oder sin(x)">
+            <button id="plot-button">Zeichnen</button>
+        </div>
+        <canvas id="myChart"></canvas>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjs/11.7.0/math.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.5.0/chart.umd.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
